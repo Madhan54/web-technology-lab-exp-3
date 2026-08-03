@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S Madhan Raj - Resume Portfolio</title>
+    <style>
+        /* CSS STYLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .portfolio-container {
+            width: 100%;
+            max-width: 800px;
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Header styling */
+        .header {
+            background-color: #ba43d4;
+            display: flex;
+            padding: 15px;
+            color: white;
+        }
+
+        .profile-pic-container {
+            width: 90px;
+            height: 90px;
+            background-color: #fff;
+            padding: 3px;
+            border: 1px solid #fff;
+        }
+
+        .profile-pic {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .header-main {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: flex-end;
+            padding-left: 20px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 8px;
+        }
+
+        .icon {
+            background-color: #fff;
+            padding: 4px;
+            font-size: 14px;
+            border-radius: 2px;
+            cursor: pointer;
+        }
+
+        .name {
+            width: 100%;
+            text-align: center;
+            font-size: 24px;
+            font-weight: normal;
+            margin-bottom: 5px;
+        }
+
+        /* Navigation tabs styling */
+        .nav-tabs {
+            background-color: #4bd1c5;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .tab-item {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-size: 14px;
+            font-weight: bold;
+            width: 25%;
+            text-align: center;
+        }
+
+        .tab-item.active {
+            background-color: #1e70a6;
+        }
+
+        /* Main Content layout */
+        .main-content {
+            background-color: #1e70a6;
+            display: flex;
+            padding: 20px;
+            min-height: 160px;
+        }
+
+        .content-left {
+            width: 50%;
+        }
+
+        .lorem-box {
+            background-color: #ffffff;
+            border: 2px dashed #4bd1c5;
+            padding: 15px;
+            font-size: 13px;
+            line-height: 1.5;
+            color: #333;
+        }
+
+        .content-right {
+            width: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .avatar-group {
+            font-size: 70px;
+            opacity: 0.4;
+            color: white;
+        }
+
+        /* Skills cards styling */
+        .skills-section {
+            background-color: #b0b9c1;
+            display: flex;
+            justify-content: space-around;
+            padding: 20px 10px;
+            gap: 10px;
+        }
+
+        .skill-card {
+            background-color: white;
+            width: 22%;
+            border: 1px solid #999;
+            text-align: center;
+            padding: 10px 5px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .skill-logo {
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: white;
+        }
+
+        .html5 .skill-logo { background-color: #e34f26; }
+        .css3 .skill-logo { background-color: #214ce5; }
+        .js .skill-logo { background-color: #007acc; }
+        .php .skill-logo { background-color: #777bb3; }
+
+        .skill-card p {
+            font-size: 12px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        /* Family Grid layout */
+        .family-section {
+            background-color: #e6edf2;
+            display: flex;
+            justify-content: space-around;
+            padding: 25px 15px;
+            gap: 15px;
+        }
+
+        .family-card {
+            width: 31%;
+            padding: 15px 10px;
+            text-align: center;
+            color: white;
+            border-radius: 4px;
+        }
+
+        .teal-bg { background-color: #1a6d82; }
+        .blue-bg { background-color: #1f619e; }
+        .green-bg { background-color: #4f8752; }
+
+        .circle-img {
+            width: 80px;
+            height: 80px;
+            background-color: #a4cfa7;
+            border-radius: 50%;
+            margin: 0 auto 10px auto;
+            border: 3px solid white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 35px;
+        }
+
+        .blue-bg .circle-img {
+            background-color: #fcd1d1;
+        }
+
+        .family-card h3 {
+            font-size: 12px;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .family-card p {
+            font-size: 11px;
+            line-height: 1.4;
+        }
+
+        /* Footer layout */
+        .footer {
+            background-color: #ffe3b3;
+            padding: 15px;
+            font-size: 12px;
+            color: #614119;
+        }
+
+        .address {
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portfolio-container">
+        
+        <!-- Header Section -->
+        <header class="header">
+            <div class="profile-pic-container">
+                <!-- Replace src with your profile photo URL if needed -->
+                <img src="https://placeholder.com" alt="Profile Picture" class="profile-pic">
+            </div>
+            <div class="header-main">
+                <div class="social-icons">
+                    <span class="icon"></span>
+                    <span class="icon"></span>
+                    <span class="icon"></span>
+                </div>
+                <h1 class="name">Mr. S Madhan Raj</h1>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="nav-tabs">
+            <a href="#" class="tab-item active">Personal</a>
+            <a href="#" class="tab-item">Academic</a>
+            <a href="#" class="tab-item">Activity</a>
+            <a href="#" class="tab-item">Others</a>
+        </nav>
+
+        <!-- Main Content Section -->
+        <main class="main-content">
+            <div class="content-left">
+                <div class="lorem-box">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent a volutpat ex, ut blandit augue. Cras malesuada consectetur leo, porta malesuada purus volutpat ut.</p>
+                </div>
+            </div>
+            <div class="content-right">
+                <div class="avatar-group">
+                    <div class="avatar-placeholder">👥</div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Skills Section -->
+        <section class="skills-section">
+            <div class="skill-card html5">
+                <div class="skill-logo">HTML</div>
+                <p>HTML5</p>
+            </div>
+            <div class="skill-card css3">
+                <div class="skill-logo">CSS</div>
+                <p>CSS3</p>
+            </div>
+            <div class="skill-card js">
+                <div class="skill-logo">JS</div>
+                <p>Javascript</p>
+            </div>
+            <div class="skill-card php">
+                <div class="skill-logo">php</div>
+                <p>PHP</p>
+            </div>
+        </section>
+
+        <!-- Family / Testimonials Section -->
+        <section class="family-section">
+            <div class="family-card teal-bg">
+                <div class="circle-img">👨‍👩‍👦</div>
+                <h3>MR. FATHER'S NAME</h3>
+                <p>It was my father who taught me to value myself. He told me that I was uncommonly beautiful and that I was the most precious thing in his life.</p>
+            </div>
+            <div class="family-card blue-bg">
+                <div class="circle-img">👩‍👦</div>
+                <h3>MRS. MOTHER'S NAME</h3>
+                <p>My mother taught me that we all have the power to achieve our dreams.</p>
+            </div>
+            <div class="family-card green-bg">
+                <div class="circle-img">👫</div>
+                <h3>SIS / BRO NAME</h3>
+                <p>A sister is both your mirror - and your opposite.</p>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="footer">
+            <p class="address">Your address</p>
+            <p class="copyright">&copy; 2026. (Register number) - Web Technology Lab Batch 1. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
